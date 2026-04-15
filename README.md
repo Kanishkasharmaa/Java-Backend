@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Java Backend SDE Course — Kanishka Sharma
 
 > **Transition:** SDET @ TCS (2.5 yrs) → Java Backend SDE  
@@ -125,3 +126,6 @@ java-backend-sde-course/
 ---
 
 > *"Your path from SDET to SDE isn't a leap — it's a structured climb. You already have more rungs on the ladder than most."*
+=======
+# Java-Backend
+>>>>>>> 885293f864d180634e02a6e1d7add5ca33fbe835
